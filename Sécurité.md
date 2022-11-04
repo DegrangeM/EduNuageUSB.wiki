@@ -1,4 +1,8 @@
-Lors du clic sur le bouton se connecter, le logiciel ouvre la page web https://nuage.apps.education.fr/
+Lors du clic sur le bouton se connecter, le logiciel ouvre la page web https://nuage.apps.education.fr/ 
+
+Here is a simple footnote[^1]. With some additional text after it.
+
+[^1]: My reference.
 
 Comme l'utilisateur n'est pas connecté, la page de connexion académique s'affiche.
 
