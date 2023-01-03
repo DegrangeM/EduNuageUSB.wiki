@@ -48,6 +48,7 @@ Le logiciel sauvegardera le contenu du dossier Cours
 - └── Plan_de_classe_vierge.pdf
 ```
 
+<!-- 
 https://www.text-tree-generator.com/
 
 =Administratif
@@ -63,3 +64,5 @@ https://www.text-tree-generator.com/
 = Programme
 = Programmes
 = Plan_de_classe_vierge.pdf
+
+-->
