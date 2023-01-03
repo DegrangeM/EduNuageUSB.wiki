@@ -4,6 +4,8 @@ Ainsi, si vous placez le dossier `EduNuageUSB` à la racine de votre clef USB, l
 
 Si mettez le dossier `EduNuageUSB` dans un dossier Cours, alors seul le dossier Cours sera sauvegardé.
 
+Lors du lancement du logiciel, vous trouverez en bas à gauche le chemin du dossier qui sera sauvegardé.
+
 ### Exemple n°1
 
 Le dossier du logiciel du logiciel est placé à la racine
@@ -46,22 +48,6 @@ Le logiciel sauvegardera uniquement le contenu du dossier Cours
 - ├── Programme
 - ├── Programmes
 - └── Plan_de_classe_vierge.pdf
-```
-
-```diff
-# ├── Administratif
-+ ├── Cours
-+ │   ├── EduNuageUSB
-+ │   │   ├── EduNuageUSB.exe
-+ │   │   └── ...
-+ │   ├── Première
-+ │   ├── Seconde
-+ │   │   ├── Chapitre_1.pdf
-+ │   │   └── Chapitre_2.pdf
-+ │   └── Terminale
-# ├── Programme
-# ├── Programmes
-# └── Plan_de_classe_vierge.pdf
 ```
 
 <!-- 
