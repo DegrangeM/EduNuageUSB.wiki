@@ -2,7 +2,7 @@ EduNuageUSB va sauvegarder le dossier parent.
 
 Ainsi, si vous placez le dossier `EduNuageUSB` à la racine de votre clef USB, le logiciel sauvegardera l'intégralité de votre clef USB.
 
-Si mettez le dossier `EduNuageUSB` dans un dossier Cours, alors seul le dossier Cours sera sauvegardé.
+Si vous mettez le dossier `EduNuageUSB` dans un dossier Cours, alors seul le dossier Cours sera sauvegardé.
 
 Lors du lancement du logiciel, vous trouverez en bas à gauche le chemin du dossier qui sera sauvegardé.
 
