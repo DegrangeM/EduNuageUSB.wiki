@@ -30,7 +30,7 @@ Le logiciel sauvegardera l'intégralité de la clef USB
 
 Le dossier du logiciel du logiciel est placé dans le dossier Cours.
 
-Le logiciel sauvegardera le contenu du dossier Cours
+Le logiciel sauvegardera uniquement le contenu du dossier Cours
 
 ```diff
 - ├── Administratif
