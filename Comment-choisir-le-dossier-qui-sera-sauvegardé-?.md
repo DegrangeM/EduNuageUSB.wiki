@@ -8,16 +8,19 @@ Si mettez le dossier `EduNuageUSB` dans un dossier Cours, alors seul le dossier 
 # Exemple Numéro 1
 # Le dossier du logiciel du logiciel est placé à la racine
 # Le logiciel sauvegardera l'intégralité de la clef USB
-+ Administratif
-+ Cours
-+   Première
-+   Seconde
-+   Terminale
-+ EduNuageUSB
-+   EduNuageUSB.exe
-+   ...
-+ Programmes
-+ Plan_de_classe_vierge.pdf
++ ├── Administratif
++ ├── Cours
++ │   ├── Première
++ │   ├── Seconde
++ │   │   ├── Chapitre_1.pdf
++ │   │   └── Chapitre_2.pdf
++ │   └── Terminale
++ ├── EduNuageUSB
++ │   ├── EduNuageUSB.exe
++ │   └── ...
++ ├── Programme
++ ├── Programmes
++ └── Plan_de_classe_vierge.pdf
 ```
 
 ```diff
