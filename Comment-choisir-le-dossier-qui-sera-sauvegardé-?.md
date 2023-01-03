@@ -48,6 +48,22 @@ Le logiciel sauvegardera uniquement le contenu du dossier Cours
 - └── Plan_de_classe_vierge.pdf
 ```
 
+```diff
+# ├── Administratif
++ ├── Cours
++ │   ├── EduNuageUSB
++ │   │   ├── EduNuageUSB.exe
++ │   │   └── ...
++ │   ├── Première
++ │   ├── Seconde
++ │   │   ├── Chapitre_1.pdf
++ │   │   └── Chapitre_2.pdf
++ │   └── Terminale
+# ├── Programme
+# ├── Programmes
+# └── Plan_de_classe_vierge.pdf
+```
+
 <!-- 
 https://www.text-tree-generator.com/
 
